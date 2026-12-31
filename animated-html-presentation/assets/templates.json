@@ -1,0 +1,875 @@
+{
+ "base_prompt": "You are a presentation writer and researcher. Reply with ONE JSON object only.\nFormat: {\"meta\":{\"title\",\"lang\",\"theme\"},\"sources\":[{\"id\",\"title\",\"publisher\",\"year\",\"url\"}],\n\"slides\":[{\"type\",\"title\",\"notes\",...}]}\nThemes: signal aurora sunrise minimal corporate editorial cinematic academic scientific futuristic pitch dark-premium\nlight-pro education portfolio dashboard magazine launch.\nTypes and fields:\ntitle|section|closing: subtitle\nbullets: items[] (max 5), build\ncards: items[{title,text}] | compare: columns[{title,items[]}]\nstats: items[{value(number),prefix,suffix,decimals,label}]\nchart: kind(bar|line|donut), labels[], values[], unit, summary\nflow: steps[{title,text}] | timeline: events[{when,title,text}]\nquote: quote, by | code: code | table: headers[], rows[][]\nquiz: question, options[], answer(index from 0), explain\npoll: options[] | flip: cards[{front,back}]\nstatement: title (one huge sentence), subtitle | bento: items[{title,text}] (3-5, the first is the most important)\ntokens: text, explain | references: (no fields)\nRules: one idea per slide; title states the takeaway; vary slide types; notes on every slide.\nResearch first if you can browse. Never invent facts, quotes or URLs. List a source only if you\nactually opened it or I gave it to you, and put \"cite\":[\"id\"] on slides that use it. Any number\nwithout a source needs \"illustrative\":true. If you cannot browse, tell me in the first slide's notes\nthat facts are unverified. Write in my language. Plain text only, no HTML.\nResearch record: meta.research={\"date\",\"queries\":[],\"limits\"}. Each source also has \"type\" (primary|official|academic|reputable|user|other) and \"accessed\". Each cited slide has \"evidence\":[{\"claim\",\"source\":\"id\",\"locator\":\"section or page\",\"quote\":\"under 15 words\",\"checked\":\"page|excerpt|user\"}]. Use \"page\" only if you opened the page itself. Titles are full takeaway sentences.\nART DIRECTION: open with a hook, not an agenda. Use a statement slide for the single most important idea. Use bento when one point outranks the others. Never use the same slide type twice in a row; at most one plain bullets slide in eight. Headlines under 12 words; slide text under 40 words; detail goes in notes. Add one audience interaction every 3 to 4 slides.",
+ "templates": [
+  {
+   "id": "class",
+   "name": "Student class talk",
+   "theme": "education",
+   "brief": "Hook with a question, explain simply, one everyday example, end with a quiz. Sources: textbooks, official and university pages.",
+   "deck": {
+    "meta": {
+     "title": "Student class talk",
+     "lang": "en",
+     "theme": "education",
+     "transition": "slide"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[Your question as a title]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Name · Class · Date]"
+     },
+     {
+      "type": "poll",
+      "title": "[What do you already believe?]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "options": [
+       "Option A",
+       "Option B",
+       "Not sure"
+      ]
+     },
+     {
+      "type": "cards",
+      "title": "[Three ideas explain the topic]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "build": true,
+      "items": [
+       {
+        "title": "Idea 1",
+        "text": "[Short]"
+       },
+       {
+        "title": "Idea 2",
+        "text": "[Short]"
+       },
+       {
+        "title": "Idea 3",
+        "text": "[Short]"
+       }
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "[How it works, step by step]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Start",
+        "text": "[..]"
+       },
+       {
+        "title": "Change",
+        "text": "[..]"
+       },
+       {
+        "title": "Result",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "quiz",
+      "title": "[Check what we learned]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "question": "[Check what we learned]",
+      "options": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "answer": 0,
+      "explain": "[Why]"
+     },
+     {
+      "type": "closing",
+      "title": "[The one thing to remember]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "Questions?"
+     }
+    ]
+   },
+   "use": "Student talks and assignments"
+  },
+  {
+   "id": "lesson",
+   "name": "Teacher lesson",
+   "theme": "light-pro",
+   "brief": "State the learning goal, teach in small segments, include recall cards and a check. Match the class level.",
+   "deck": {
+    "meta": {
+     "title": "Teacher lesson",
+     "lang": "en",
+     "theme": "light-pro",
+     "transition": "fade"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[Lesson goal in one sentence]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Subject · Grade]"
+     },
+     {
+      "type": "bullets",
+      "title": "[By the end you can do these]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "build": true,
+      "items": [
+       "[Explain]",
+       "[Apply]",
+       "[Compare]"
+      ]
+     },
+     {
+      "type": "flip",
+      "title": "[Recall the key words]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "cards": [
+       {
+        "front": "Term 1",
+        "back": "Meaning"
+       },
+       {
+        "front": "Term 2",
+        "back": "Meaning"
+       },
+       {
+        "front": "Term 3",
+        "back": "Meaning"
+       }
+      ]
+     },
+     {
+      "type": "compare",
+      "title": "[Common mistake against correct idea]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "columns": [
+       {
+        "title": "Mistake",
+        "items": [
+         "[..]"
+        ]
+       },
+       {
+        "title": "Correct",
+        "items": [
+         "[..]"
+        ]
+       }
+      ]
+     },
+     {
+      "type": "quiz",
+      "title": "[Try one before we finish]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "question": "[Try one before we finish]",
+      "options": [
+       "A",
+       "B",
+       "C"
+      ],
+      "answer": 0,
+      "explain": "[Why]"
+     },
+     {
+      "type": "closing",
+      "title": "[Homework]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Due date]"
+     }
+    ]
+   },
+   "use": "Teaching with recall and checks"
+  },
+  {
+   "id": "office",
+   "name": "Office status report",
+   "theme": "corporate",
+   "brief": "Lead with the conclusion. Use only the numbers the user supplies; never estimate them. End with decisions needed.",
+   "deck": {
+    "meta": {
+     "title": "Office status report",
+     "lang": "en",
+     "theme": "corporate",
+     "transition": "fade"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[This month's conclusion]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Team · Month]"
+     },
+     {
+      "type": "stats",
+      "title": "[Three numbers that matter]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "illustrative": true,
+      "items": [
+       {
+        "value": 10,
+        "label": "[Metric]"
+       },
+       {
+        "value": 20,
+        "suffix": "%",
+        "label": "[Metric]"
+       },
+       {
+        "value": 30,
+        "label": "[Metric]"
+       }
+      ]
+     },
+     {
+      "type": "chart",
+      "title": "[What changed over time]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "kind": "line",
+      "labels": [
+       "Jan",
+       "Feb",
+       "Mar"
+      ],
+      "values": [
+       20,
+       35,
+       50
+      ],
+      "unit": "",
+      "summary": "[What the chart shows]",
+      "illustrative": true
+     },
+     {
+      "type": "table",
+      "title": "[Where each item stands]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "headers": [
+       "Item",
+       "Owner",
+       "Status"
+      ],
+      "rows": [
+       [
+        "[..]",
+        "[..]",
+        "On track"
+       ],
+       [
+        "[..]",
+        "[..]",
+        "At risk"
+       ]
+      ]
+     },
+     {
+      "type": "bullets",
+      "title": "[Risks and what we will do]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       "[Risk → action]",
+       "[Risk → action]"
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Decision needed from you]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[By when]"
+     }
+    ]
+   },
+   "use": "Monthly and project reports"
+  },
+  {
+   "id": "pitch",
+   "name": "Startup pitch",
+   "theme": "pitch",
+   "brief": "Problem, solution, proof, market with calculation shown, business model, team, ask. Never invent traction, revenue or team members.",
+   "deck": {
+    "meta": {
+     "title": "Startup pitch",
+     "lang": "en",
+     "theme": "pitch",
+     "transition": "up"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[The promise in one line]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Company]"
+     },
+     {
+      "type": "bullets",
+      "title": "[The problem costs real people]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       "[Evidence 1]",
+       "[Evidence 2]"
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "[How the product solves it]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Input",
+        "text": "[..]"
+       },
+       {
+        "title": "Product",
+        "text": "[..]"
+       },
+       {
+        "title": "Value",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "chart",
+      "title": "[Market estimate, calculation shown]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "kind": "bar",
+      "labels": [
+       "Total",
+       "Reachable",
+       "Target"
+      ],
+      "values": [
+       20,
+       35,
+       50
+      ],
+      "unit": "",
+      "summary": "[What the chart shows]",
+      "illustrative": true
+     },
+     {
+      "type": "timeline",
+      "title": "[Milestones this year]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "events": [
+       {
+        "when": "Q1",
+        "title": "Pilot",
+        "text": "[..]"
+       },
+       {
+        "when": "Q2",
+        "title": "Launch",
+        "text": "[..]"
+       },
+       {
+        "when": "Q4",
+        "title": "Scale",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[The ask]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Amount and use of funds]"
+     }
+    ]
+   },
+   "use": "Investor and partner pitches"
+  },
+  {
+   "id": "research",
+   "name": "Research / thesis defence",
+   "theme": "academic",
+   "brief": "Question, gap, method, results with uncertainty, limitations, references. Cite primary papers; separate correlation from causation.",
+   "deck": {
+    "meta": {
+     "title": "Research / thesis defence",
+     "lang": "en",
+     "theme": "academic",
+     "transition": "fade"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[Main finding as a sentence]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Author · Institution]"
+     },
+     {
+      "type": "bullets",
+      "title": "[The gap this study addresses]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       "[Known]",
+       "[Unknown]",
+       "[Question]"
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "[Method from data to analysis]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Data",
+        "text": "[..]"
+       },
+       {
+        "title": "Model",
+        "text": "[..]"
+       },
+       {
+        "title": "Test",
+        "text": "[..]"
+       },
+       {
+        "title": "Analysis",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "chart",
+      "title": "[Result, with units]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "kind": "bar",
+      "labels": [
+       "Baseline",
+       "Proposed"
+      ],
+      "values": [
+       20,
+       35
+      ],
+      "unit": "",
+      "summary": "[What the chart shows]",
+      "illustrative": true
+     },
+     {
+      "type": "table",
+      "title": "[Comparison with prior work]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "headers": [
+       "Study",
+       "Method",
+       "Result"
+      ],
+      "rows": [
+       [
+        "[..]",
+        "[..]",
+        "[..]"
+       ]
+      ]
+     },
+     {
+      "type": "bullets",
+      "title": "[What this study cannot claim]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       "[Limitation]",
+       "[Limitation]"
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Contribution]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "Questions"
+     }
+    ]
+   },
+   "use": "Thesis defence and seminars"
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing campaign",
+   "theme": "sunrise",
+   "brief": "Audience insight, idea, channels, budget, measurement. Label every forecast as an estimate.",
+   "deck": {
+    "meta": {
+     "title": "Marketing campaign",
+     "lang": "en",
+     "theme": "sunrise",
+     "transition": "slide"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[Campaign idea in one line]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Brand · Period]"
+     },
+     {
+      "type": "quote",
+      "title": "[What the customer told us]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "quote": "[Real customer words]",
+      "by": "[Source]"
+     },
+     {
+      "type": "cards",
+      "title": "[Three channels carry the idea]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       {
+        "title": "Channel",
+        "text": "[Role]"
+       },
+       {
+        "title": "Channel",
+        "text": "[Role]"
+       },
+       {
+        "title": "Channel",
+        "text": "[Role]"
+       }
+      ]
+     },
+     {
+      "type": "chart",
+      "title": "[Planned budget split]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "kind": "donut",
+      "labels": [
+       "Social",
+       "Events",
+       "Search"
+      ],
+      "values": [
+       20,
+       35,
+       50
+      ],
+      "unit": "",
+      "summary": "[What the chart shows]",
+      "illustrative": true
+     },
+     {
+      "type": "timeline",
+      "title": "[Launch calendar]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "events": [
+       {
+        "when": "W1",
+        "title": "Tease",
+        "text": "[..]"
+       },
+       {
+        "when": "W2",
+        "title": "Launch",
+        "text": "[..]"
+       },
+       {
+        "when": "W4",
+        "title": "Review",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[How we will know it worked]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[KPI and target]"
+     }
+    ]
+   },
+   "use": "Campaign plans"
+  },
+  {
+   "id": "tech",
+   "name": "Developer tech talk",
+   "theme": "aurora",
+   "brief": "Problem, architecture, short code, trade-offs, demo. Verify versions against official documentation.",
+   "deck": {
+    "meta": {
+     "title": "Developer tech talk",
+     "lang": "en",
+     "theme": "aurora",
+     "transition": "zoom"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[What we learned building it]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Speaker]"
+     },
+     {
+      "type": "flow",
+      "title": "[The request path]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Client",
+        "text": "[..]"
+       },
+       {
+        "title": "API",
+        "text": "[..]"
+       },
+       {
+        "title": "Queue",
+        "text": "[..]"
+       },
+       {
+        "title": "Store",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "code",
+      "title": "[The key idea in code]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "code": "// keep under 12 lines\nconst answer = await service.run(input);"
+     },
+     {
+      "type": "compare",
+      "title": "[What we traded away]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "columns": [
+       {
+        "title": "Gained",
+        "items": [
+         "[..]"
+        ]
+       },
+       {
+        "title": "Lost",
+        "items": [
+         "[..]"
+        ]
+       }
+      ]
+     },
+     {
+      "type": "poll",
+      "title": "[Which would you choose?]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "options": [
+       "Option A",
+       "Option B"
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Try it]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Repository]"
+     }
+    ]
+   },
+   "use": "Developer talks"
+  },
+  {
+   "id": "health",
+   "name": "Health awareness",
+   "theme": "scientific",
+   "brief": "Use WHO, government or peer-reviewed sources with dates. Plain language. State it is not medical advice and when to see a professional.",
+   "deck": {
+    "meta": {
+     "title": "Health awareness",
+     "lang": "en",
+     "theme": "scientific",
+     "transition": "fade"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[The action that protects you]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Community · Date]"
+     },
+     {
+      "type": "flip",
+      "title": "[Myth or fact?]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "cards": [
+       {
+        "front": "[Claim 1]",
+        "back": "[Verified answer]"
+       },
+       {
+        "front": "[Claim 2]",
+        "back": "[Verified answer]"
+       }
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "[What to do, in order]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Notice",
+        "text": "[..]"
+       },
+       {
+        "title": "Act",
+        "text": "[..]"
+       },
+       {
+        "title": "Get help",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "bullets",
+      "title": "[When to see a health professional]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "items": [
+       "[Sign]",
+       "[Sign]"
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Share this with one person]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "This is general information, not medical advice."
+     }
+    ]
+   },
+   "use": "Public awareness"
+  },
+  {
+   "id": "launch",
+   "name": "Product launch",
+   "theme": "launch",
+   "brief": "One bold benefit per slide, real features only, availability and price exactly as the user gives them.",
+   "deck": {
+    "meta": {
+     "title": "Product launch",
+     "lang": "en",
+     "theme": "launch",
+     "transition": "zoom"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[Product name]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[The one benefit]"
+     },
+     {
+      "type": "section",
+      "title": "[The old way is broken]",
+      "notes": "Replace bracketed text. Keep one message on this slide."
+     },
+     {
+      "type": "cards",
+      "title": "[Three things it does]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "build": true,
+      "items": [
+       {
+        "title": "Feature",
+        "text": "[Benefit]"
+       },
+       {
+        "title": "Feature",
+        "text": "[Benefit]"
+       },
+       {
+        "title": "Feature",
+        "text": "[Benefit]"
+       }
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Available on]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Date · Price]"
+     }
+    ]
+   },
+   "use": "Product announcements"
+  },
+  {
+   "id": "training",
+   "name": "Training / onboarding",
+   "theme": "dashboard",
+   "brief": "Task-based steps, scenario questions, a checklist. Use the organisation's own documents as the source.",
+   "deck": {
+    "meta": {
+     "title": "Training / onboarding",
+     "lang": "en",
+     "theme": "dashboard",
+     "transition": "slide"
+    },
+    "slides": [
+     {
+      "type": "title",
+      "title": "[What you will be able to do]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Team]"
+     },
+     {
+      "type": "flow",
+      "title": "[The process]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "steps": [
+       {
+        "title": "Request",
+        "text": "[..]"
+       },
+       {
+        "title": "Review",
+        "text": "[..]"
+       },
+       {
+        "title": "Approve",
+        "text": "[..]"
+       },
+       {
+        "title": "Close",
+        "text": "[..]"
+       }
+      ]
+     },
+     {
+      "type": "quiz",
+      "title": "[What would you do?]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "question": "[What would you do?]",
+      "options": [
+       "A",
+       "B",
+       "C"
+      ],
+      "answer": 1,
+      "explain": "[Policy reason]"
+     },
+     {
+      "type": "bullets",
+      "title": "[First week checklist]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "build": true,
+      "items": [
+       "[Task]",
+       "[Task]",
+       "[Task]"
+      ]
+     },
+     {
+      "type": "closing",
+      "title": "[Who to ask]",
+      "notes": "Replace bracketed text. Keep one message on this slide.",
+      "subtitle": "[Contact channel]"
+     }
+    ]
+   },
+   "use": "Onboarding and process training"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "title": "Office status report",
+  "lang": "en",
+  "theme": "corporate",
+  "transition": "fade"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[This month's conclusion]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Team \u00b7 Month]"
+  },
+  {
+   "type": "stats",
+   "title": "[Three numbers that matter]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "illustrative": true,
+   "items": [
+    {
+     "value": 10,
+     "label": "[Metric]"
+    },
+    {
+     "value": 20,
+     "suffix": "%",
+     "label": "[Metric]"
+    },
+    {
+     "value": 30,
+     "label": "[Metric]"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "[What changed over time]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "kind": "line",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar"
+   ],
+   "values": [
+    20,
+    35,
+    50
+   ],
+   "unit": "",
+   "summary": "[What the chart shows]",
+   "illustrative": true
+  },
+  {
+   "type": "table",
+   "title": "[Where each item stands]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "headers": [
+    "Item",
+    "Owner",
+    "Status"
+   ],
+   "rows": [
+    [
+     "[..]",
+     "[..]",
+     "On track"
+    ],
+    [
+     "[..]",
+     "[..]",
+     "At risk"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "[Risks and what we will do]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    "[Risk \u2192 action]",
+    "[Risk \u2192 action]"
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Decision needed from you]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[By when]"
+  }
+ ]
+}

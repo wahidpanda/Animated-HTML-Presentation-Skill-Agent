@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "title": "Climate change: what we know and what we can do",
+  "lang": "en",
+  "theme": "sunrise",
+  "research": {
+   "date": "2026-12-30",
+   "queries": [
+    "IPCC AR6 synthesis report 1.1°C 2011-2020 headline statements CO2 410 ppm"
+   ],
+   "limits": "Claims were checked against search-result excerpts, not by reading each source in full. Verify before real use."
+  }
+ },
+ "sources": [
+  {
+   "id": "syr",
+   "title": "AR6 Synthesis Report: Longer Report",
+   "publisher": "IPCC",
+   "year": 2023,
+   "url": "https://www.ipcc.ch/report/ar6/syr/longer-report/",
+   "accessed": "2026-12-30",
+   "type": "official"
+  },
+  {
+   "id": "spm",
+   "title": "AR6 Synthesis Report: Summary for Policymakers",
+   "publisher": "IPCC",
+   "year": 2023,
+   "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+   "accessed": "2026-12-30",
+   "type": "official"
+  }
+ ],
+ "slides": [
+  {
+   "type": "title",
+   "title": "Climate change: what we know and what we can do",
+   "notes": "Ask: what was last summer like?",
+   "subtitle": "For high-school students"
+  },
+  {
+   "type": "statement",
+   "title": "The question is no longer whether, but how much.",
+   "subtitle": "And the answer depends on what happens next.",
+   "notes": "Pause here."
+  },
+  {
+   "type": "compare",
+   "title": "Weather and climate are not the same",
+   "notes": "Give everyday examples.",
+   "columns": [
+    {
+     "title": "Weather",
+     "items": [
+      "Conditions over hours or days",
+      "Will it rain today?"
+     ]
+    },
+    {
+     "title": "Climate",
+     "items": [
+      "The pattern over a long period",
+      "Usually averaged over about 30 years"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The planet has already warmed",
+   "notes": "Compared with 1850–1900, for 2011–2020.",
+   "cite": [
+    "syr"
+   ],
+   "items": [
+    {
+     "value": 1.1,
+     "suffix": "°C",
+     "decimals": 1,
+     "label": "rise in global surface temperature"
+    },
+    {
+     "value": 410,
+     "suffix": " ppm",
+     "label": "CO₂ in the air in 2019"
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "Surface temperature was about 1.1°C above 1850–1900 in 2011–2020.",
+     "source": "syr",
+     "locator": "Section 2.1.1",
+     "checked": "excerpt",
+     "quote": "Global surface temperature was around 1.1°C above 1850–1900"
+    },
+    {
+     "claim": "CO2 concentration reached 410 ppm in 2019.",
+     "source": "syr",
+     "locator": "Section 2.1.1",
+     "checked": "excerpt"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "Land has warmed more than the ocean",
+   "notes": "Uncertainty ranges are in the report.",
+   "cite": [
+    "syr"
+   ],
+   "kind": "bar",
+   "unit": "°C",
+   "labels": [
+    "Land",
+    "Global average",
+    "Ocean"
+   ],
+   "values": [
+    1.59,
+    1.09,
+    0.88
+   ],
+   "summary": "In 2011–2020, warming over land was larger than over the ocean.",
+   "evidence": [
+    {
+     "claim": "Warming: land 1.59°C, global 1.09°C, ocean 0.88°C.",
+     "source": "syr",
+     "locator": "Section 2.1.1",
+     "checked": "excerpt"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Greenhouse gases hold back heat",
+   "notes": "Click each step.",
+   "steps": [
+    {
+     "title": "Sunlight",
+     "text": "Sunlight reaches Earth and warms land and water."
+    },
+    {
+     "title": "Heat leaves",
+     "text": "The warm surface gives off heat."
+    },
+    {
+     "title": "Gases trap",
+     "text": "Greenhouse gases hold back part of that heat."
+    },
+    {
+     "title": "Warming",
+     "text": "More of these gases means more heat is kept."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Risk is not shared equally",
+   "notes": "Discuss who is most exposed where you live.",
+   "cite": [
+    "spm"
+   ],
+   "items": [
+    {
+     "value": 15,
+     "suffix": "×",
+     "label": "higher death rates from floods, droughts and storms in highly vulnerable regions than in very low ones (2010–2020)"
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "Mortality from floods, droughts and storms was 15 times higher in highly vulnerable regions (2010–2020).",
+     "source": "spm",
+     "locator": "Summary for Policymakers, section A",
+     "checked": "excerpt",
+     "quote": "15 times higher in highly vulnerable regions"
+    }
+   ]
+  },
+  {
+   "type": "bento",
+   "title": "We can cut emissions and adapt",
+   "notes": "Two tracks.",
+   "cite": [
+    "spm"
+   ],
+   "items": [
+    {
+     "title": "Cut emissions",
+     "text": "Halting warming needs net zero CO₂ emissions."
+    },
+    {
+     "title": "Adapt",
+     "text": "Shelters, early warnings and resilient farming."
+    },
+    {
+     "title": "Your part",
+     "text": "Save energy, protect trees, share what you know."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "Limiting warming requires net zero CO2 emissions.",
+     "source": "spm",
+     "locator": "Headline statement B.5",
+     "checked": "excerpt"
+    }
+   ]
+  },
+  {
+   "type": "references",
+   "title": "References",
+   "notes": "Encourage reading the original report."
+  }
+ ]
+}

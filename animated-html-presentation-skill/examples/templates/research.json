@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "title": "Research / thesis defence",
+  "lang": "en",
+  "theme": "academic",
+  "transition": "fade"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[Main finding as a sentence]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Author \u00b7 Institution]"
+  },
+  {
+   "type": "bullets",
+   "title": "[The gap this study addresses]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    "[Known]",
+    "[Unknown]",
+    "[Question]"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "[Method from data to analysis]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Data",
+     "text": "[..]"
+    },
+    {
+     "title": "Model",
+     "text": "[..]"
+    },
+    {
+     "title": "Test",
+     "text": "[..]"
+    },
+    {
+     "title": "Analysis",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "[Result, with units]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "kind": "bar",
+   "labels": [
+    "Baseline",
+    "Proposed"
+   ],
+   "values": [
+    20,
+    35
+   ],
+   "unit": "",
+   "summary": "[What the chart shows]",
+   "illustrative": true
+  },
+  {
+   "type": "table",
+   "title": "[Comparison with prior work]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "headers": [
+    "Study",
+    "Method",
+    "Result"
+   ],
+   "rows": [
+    [
+     "[..]",
+     "[..]",
+     "[..]"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "[What this study cannot claim]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    "[Limitation]",
+    "[Limitation]"
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Contribution]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "Questions"
+  }
+ ]
+}

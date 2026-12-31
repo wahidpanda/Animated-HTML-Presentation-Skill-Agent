@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "title": "Training / onboarding",
+  "lang": "en",
+  "theme": "dashboard",
+  "transition": "slide"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[What you will be able to do]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Team]"
+  },
+  {
+   "type": "flow",
+   "title": "[The process]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Request",
+     "text": "[..]"
+    },
+    {
+     "title": "Review",
+     "text": "[..]"
+    },
+    {
+     "title": "Approve",
+     "text": "[..]"
+    },
+    {
+     "title": "Close",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "[What would you do?]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "question": "[What would you do?]",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer": 1,
+   "explain": "[Policy reason]"
+  },
+  {
+   "type": "bullets",
+   "title": "[First week checklist]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "build": true,
+   "items": [
+    "[Task]",
+    "[Task]",
+    "[Task]"
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Who to ask]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Contact channel]"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "title": "Product launch",
+  "lang": "en",
+  "theme": "launch",
+  "transition": "zoom"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[Product name]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[The one benefit]"
+  },
+  {
+   "type": "section",
+   "title": "[The old way is broken]",
+   "notes": "Replace bracketed text. Keep one message on this slide."
+  },
+  {
+   "type": "cards",
+   "title": "[Three things it does]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "build": true,
+   "items": [
+    {
+     "title": "Feature",
+     "text": "[Benefit]"
+    },
+    {
+     "title": "Feature",
+     "text": "[Benefit]"
+    },
+    {
+     "title": "Feature",
+     "text": "[Benefit]"
+    }
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Available on]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Date \u00b7 Price]"
+  }
+ ]
+}

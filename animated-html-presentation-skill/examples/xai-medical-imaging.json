@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "title": "Explainable AI in Medical Imaging",
+  "lang": "en",
+  "theme": "academic",
+  "research": {
+   "date": "2026-12-30",
+   "queries": [
+    "arXiv 1610.02391 Grad-CAM; 1810.03292 Sanity Checks for Saliency Maps"
+   ],
+   "limits": "Claims were checked against search-result excerpts, not by reading each source in full. Verify before real use."
+  }
+ },
+ "sources": [
+  {
+   "id": "gradcam",
+   "title": "Grad-CAM: Why did you say that? (arXiv:1611.07450)",
+   "publisher": "Selvaraju et al.",
+   "year": 2016,
+   "url": "https://ar5iv.arxiv.org/html/1611.07450",
+   "accessed": "2026-12-30",
+   "type": "primary"
+  },
+  {
+   "id": "sanity",
+   "title": "Sanity Checks for Saliency Maps",
+   "publisher": "Adebayo et al., NeurIPS",
+   "year": 2018,
+   "url": "https://arxiv.org/abs/1810.03292",
+   "accessed": "2026-12-30",
+   "type": "primary"
+  }
+ ],
+ "slides": [
+  {
+   "type": "title",
+   "title": "A convincing heatmap is not yet an explanation",
+   "notes": "Framing: a study proposal, not results.",
+   "subtitle": "Explainable AI in medical imaging: a proposed evaluation protocol"
+  },
+  {
+   "type": "bullets",
+   "title": "Clinicians need to know when to doubt a model",
+   "notes": "Motivate with a shortcut-learning scenario.",
+   "items": [
+    "Accuracy alone does not show what a model used",
+    "Artifacts can act as shortcuts",
+    "An explanation must be tested, not only viewed"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Grad-CAM localises the regions behind a class score",
+   "notes": "Gradient-weighted class activation mapping.",
+   "cite": [
+    "gradcam"
+   ],
+   "steps": [
+    {
+     "title": "Image",
+     "text": "Input passes through a convolutional network."
+    },
+    {
+     "title": "Gradients",
+     "text": "Class-score gradients are taken at a late convolutional layer."
+    },
+    {
+     "title": "Weights",
+     "text": "Gradients are pooled into one weight per feature map."
+    },
+    {
+     "title": "Heatmap",
+     "text": "A weighted sum followed by ReLU gives a coarse map."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "Grad-CAM uses gradients of a class score to localise important regions.",
+     "source": "gradcam",
+     "locator": "Abstract",
+     "checked": "excerpt",
+     "quote": "uses class-specific gradient information to localize important regions"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Visual appeal can mislead",
+   "notes": "Adebayo et al. propose randomisation tests.",
+   "cite": [
+    "sanity"
+   ],
+   "items": [
+    "Randomise model weights: the map should change",
+    "Randomise training labels: the map should change",
+    "Some saliency methods fail these tests"
+   ],
+   "evidence": [
+    {
+     "claim": "Relying only on visual assessment of saliency maps can mislead.",
+     "source": "sanity",
+     "locator": "Abstract",
+     "checked": "excerpt",
+     "quote": "reliance, solely, on visual assessment can be misleading"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Proposed evaluation protocol",
+   "notes": "Methodology to be refined with radiologists.",
+   "headers": [
+    "Stage",
+    "Measure",
+    "Guards against"
+   ],
+   "rows": [
+    [
+     "Data split by patient",
+     "No patient in two splits",
+     "Leakage"
+    ],
+    [
+     "Randomisation tests",
+     "Map similarity",
+     "Model-independent maps"
+    ],
+    [
+     "Expert region overlap",
+     "IoU",
+     "Wrong localisation"
+    ],
+    [
+     "External site",
+     "AUC and overlap",
+     "Site shortcuts"
+    ]
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "How results would be reported",
+   "notes": "Numbers are placeholders to show the figure design.",
+   "illustrative": true,
+   "kind": "bar",
+   "unit": "",
+   "labels": [
+    "Internal test",
+    "External site"
+   ],
+   "values": [
+    0.62,
+    0.41
+   ],
+   "summary": "Invented example: overlap with expert regions drops at an external site."
+  },
+  {
+   "type": "bullets",
+   "title": "This protocol cannot prove clinical benefit",
+   "notes": "State these before anyone asks.",
+   "items": [
+    "Coarse heatmaps miss small lesions",
+    "Overlap is not proof of causal use",
+    "Expert annotations disagree",
+    "No clinical benefit is shown by this protocol"
+   ]
+  },
+  {
+   "type": "references",
+   "title": "References",
+   "notes": "Full bibliography."
+  }
+ ]
+}

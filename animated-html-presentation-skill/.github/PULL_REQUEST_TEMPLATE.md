@@ -1,0 +1,4 @@
+- [ ] `python -m unittest discover -s tests` passes
+- [ ] Examples rebuilt if the engine changed
+- [ ] No new network dependency, or it is explained
+- [ ] CHANGELOG updated

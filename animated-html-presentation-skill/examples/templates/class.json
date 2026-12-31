@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "title": "Student class talk",
+  "lang": "en",
+  "theme": "education",
+  "transition": "slide"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[Your question as a title]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Name \u00b7 Class \u00b7 Date]"
+  },
+  {
+   "type": "poll",
+   "title": "[What do you already believe?]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "options": [
+    "Option A",
+    "Option B",
+    "Not sure"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "[Three ideas explain the topic]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "build": true,
+   "items": [
+    {
+     "title": "Idea 1",
+     "text": "[Short]"
+    },
+    {
+     "title": "Idea 2",
+     "text": "[Short]"
+    },
+    {
+     "title": "Idea 3",
+     "text": "[Short]"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "[How it works, step by step]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Start",
+     "text": "[..]"
+    },
+    {
+     "title": "Change",
+     "text": "[..]"
+    },
+    {
+     "title": "Result",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "[Check what we learned]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "question": "[Check what we learned]",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "explain": "[Why]"
+  },
+  {
+   "type": "closing",
+   "title": "[The one thing to remember]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "Questions?"
+  }
+ ]
+}

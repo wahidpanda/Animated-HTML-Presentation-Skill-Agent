@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "title": "LedgerLeaf pitch (fictional)",
+  "lang": "en",
+  "theme": "pitch",
+  "transition": "up"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "Month-end close in hours, not days",
+   "notes": "LedgerLeaf is a fictional company used as an example.",
+   "kicker": "LedgerLeaf · fictional example",
+   "subtitle": "AI bookkeeping assistant for small businesses"
+  },
+  {
+   "type": "bullets",
+   "title": "Problem: small teams close the books by hand",
+   "notes": "Replace with interview evidence.",
+   "items": [
+    "Receipts arrive in chats, email and paper",
+    "Matching is slow and error-prone",
+    "Owners see cash position late"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Solution: capture, match, explain",
+   "notes": "Demo here.",
+   "build": true,
+   "items": [
+    {
+     "title": "Capture",
+     "text": "Forward or photograph any receipt."
+    },
+    {
+     "title": "Match",
+     "text": "Suggested ledger entries with confidence."
+    },
+    {
+     "title": "Explain",
+     "text": "Plain-language monthly summary; a human approves."
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Product: a human stays in control",
+   "notes": "Click through.",
+   "steps": [
+    {
+     "title": "Upload",
+     "text": "Documents enter a secure inbox."
+    },
+    {
+     "title": "Extract",
+     "text": "Fields are read from each document."
+    },
+    {
+     "title": "Review",
+     "text": "Low-confidence items are flagged."
+    },
+    {
+     "title": "Post",
+     "text": "Approved entries sync to accounting software."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Market: a bottom-up estimate",
+   "notes": "50,000 x 25 x 12 = 15,000,000. All assumptions.",
+   "illustrative": true,
+   "items": [
+    {
+     "value": 50000,
+     "label": "reachable businesses (assumed)"
+    },
+    {
+     "value": 25,
+     "prefix": "$",
+     "label": "monthly price (assumed)"
+    },
+    {
+     "value": 15,
+     "prefix": "$",
+     "suffix": "M",
+     "label": "annual revenue pool"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Business model: subscription tiers",
+   "notes": "Prices are hypotheses to test.",
+   "illustrative": true,
+   "headers": [
+    "Plan",
+    "Price / month",
+    "For"
+   ],
+   "rows": [
+    [
+     "Solo",
+     "$12",
+     "Freelancers"
+    ],
+    [
+     "Team",
+     "$25",
+     "Up to 10 people"
+    ],
+    [
+     "Firm",
+     "$99",
+     "Accountants"
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Roadmap: prove value before scaling",
+   "notes": "Dates are targets.",
+   "illustrative": true,
+   "events": [
+    {
+     "when": "Q1",
+     "title": "Pilot",
+     "text": "10 design partners"
+    },
+    {
+     "when": "Q2",
+     "title": "Launch",
+     "text": "Paid beta"
+    },
+    {
+     "when": "Q4",
+     "title": "Scale",
+     "text": "Accountant channel"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Team: roles we are filling",
+   "notes": "Use real names only in a real pitch.",
+   "items": [
+    {
+     "title": "Product lead",
+     "text": "Small-business research."
+    },
+    {
+     "title": "ML engineer",
+     "text": "Document extraction."
+    },
+    {
+     "title": "Accounting advisor",
+     "text": "Controls and compliance."
+    }
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "Help us run the pilot",
+   "notes": "State the real ask and use of funds.",
+   "subtitle": "Illustrative ask: introductions to 10 pilot businesses"
+  }
+ ]
+}

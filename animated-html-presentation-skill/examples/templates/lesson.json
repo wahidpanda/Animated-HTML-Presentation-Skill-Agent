@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "title": "Teacher lesson",
+  "lang": "en",
+  "theme": "light-pro",
+  "transition": "fade"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[Lesson goal in one sentence]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Subject \u00b7 Grade]"
+  },
+  {
+   "type": "bullets",
+   "title": "[By the end you can do these]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "build": true,
+   "items": [
+    "[Explain]",
+    "[Apply]",
+    "[Compare]"
+   ]
+  },
+  {
+   "type": "flip",
+   "title": "[Recall the key words]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "cards": [
+    {
+     "front": "Term 1",
+     "back": "Meaning"
+    },
+    {
+     "front": "Term 2",
+     "back": "Meaning"
+    },
+    {
+     "front": "Term 3",
+     "back": "Meaning"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "[Common mistake against correct idea]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "columns": [
+    {
+     "title": "Mistake",
+     "items": [
+      "[..]"
+     ]
+    },
+    {
+     "title": "Correct",
+     "items": [
+      "[..]"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "[Try one before we finish]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "question": "[Try one before we finish]",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer": 0,
+   "explain": "[Why]"
+  },
+  {
+   "type": "closing",
+   "title": "[Homework]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Due date]"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "Startup pitch",
+  "lang": "en",
+  "theme": "pitch",
+  "transition": "up"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[The promise in one line]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Company]"
+  },
+  {
+   "type": "bullets",
+   "title": "[The problem costs real people]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    "[Evidence 1]",
+    "[Evidence 2]"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "[How the product solves it]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Input",
+     "text": "[..]"
+    },
+    {
+     "title": "Product",
+     "text": "[..]"
+    },
+    {
+     "title": "Value",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "[Market estimate, calculation shown]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "kind": "bar",
+   "labels": [
+    "Total",
+    "Reachable",
+    "Target"
+   ],
+   "values": [
+    20,
+    35,
+    50
+   ],
+   "unit": "",
+   "summary": "[What the chart shows]",
+   "illustrative": true
+  },
+  {
+   "type": "timeline",
+   "title": "[Milestones this year]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "events": [
+    {
+     "when": "Q1",
+     "title": "Pilot",
+     "text": "[..]"
+    },
+    {
+     "when": "Q2",
+     "title": "Launch",
+     "text": "[..]"
+    },
+    {
+     "when": "Q4",
+     "title": "Scale",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[The ask]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Amount and use of funds]"
+  }
+ ]
+}

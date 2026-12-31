@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "title": "How Large Language Models Work",
+  "lang": "en",
+  "theme": "aurora",
+  "transition": "zoom",
+  "research": {
+   "date": "2026-12-30",
+   "queries": [
+    "arXiv 1706.03762 Attention Is All You Need"
+   ],
+   "limits": "Claims were checked against search-result excerpts, not by reading each source in full. Verify before real use."
+  }
+ },
+ "sources": [
+  {
+   "id": "att",
+   "title": "Attention Is All You Need",
+   "publisher": "Vaswani et al., arXiv",
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1706.03762",
+   "accessed": "2026-12-30",
+   "type": "primary"
+  }
+ ],
+ "slides": [
+  {
+   "type": "title",
+   "title": "An LLM predicts the next token, again and again",
+   "notes": "Set the one idea to remember.",
+   "subtitle": "An interactive tour"
+  },
+  {
+   "type": "tokens",
+   "title": "Text is first split into tokens",
+   "notes": "Type a sentence.",
+   "text": "Transformers read text as tokens!",
+   "explain": "Illustration only: this splits words and punctuation. Real tokenizers often split words into smaller pieces."
+  },
+  {
+   "type": "flow",
+   "title": "From text to the next token",
+   "notes": "Click every stage.",
+   "cite": [
+    "att"
+   ],
+   "steps": [
+    {
+     "title": "Embed",
+     "text": "Each token becomes a vector, with position information."
+    },
+    {
+     "title": "Attend",
+     "text": "Each position weighs earlier positions."
+    },
+    {
+     "title": "Transform",
+     "text": "A feed-forward network processes each position; layers repeat."
+    },
+    {
+     "title": "Predict",
+     "text": "Scores become probabilities; one token is chosen."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "The Transformer uses self-attention and feed-forward layers.",
+     "source": "att",
+     "locator": "Section 3",
+     "checked": "excerpt"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "title": "Attention in one line",
+   "notes": "Q queries, K keys, V values.",
+   "cite": [
+    "att"
+   ],
+   "code": "Attention(Q, K, V) = softmax( Q\u00b7K\u1d40 / \u221ad\u2096 ) \u00b7 V",
+   "evidence": [
+    {
+     "claim": "Attention is a softmax of scaled query-key products applied to values.",
+     "source": "att",
+     "locator": "Section 3.2.1",
+     "checked": "excerpt"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "The model outputs probabilities",
+   "notes": "Prompt: 'The sky is'.",
+   "illustrative": true,
+   "kind": "bar",
+   "unit": "%",
+   "labels": [
+    "blue",
+    "clear",
+    "dark",
+    "falling"
+   ],
+   "values": [
+    62,
+    21,
+    12,
+    5
+   ],
+   "summary": "Invented probabilities: 'blue' is the likeliest next token."
+  },
+  {
+   "type": "timeline",
+   "title": "Generation is a loop",
+   "notes": "Press next to build.",
+   "build": true,
+   "events": [
+    {
+     "when": "1",
+     "title": "Prompt",
+     "text": "The sky"
+    },
+    {
+     "when": "2",
+     "title": "Predict",
+     "text": "is"
+    },
+    {
+     "when": "3",
+     "title": "Append",
+     "text": "The sky is"
+    },
+    {
+     "when": "4",
+     "title": "Repeat",
+     "text": "blue"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Does fluent text guarantee true text?",
+   "notes": "Lead into verification.",
+   "question": "Does fluent text guarantee true text?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "explain": "Prediction of likely text is not the same as checking facts."
+  },
+  {
+   "type": "references",
+   "title": "References",
+   "notes": ""
+  }
+ ]
+}

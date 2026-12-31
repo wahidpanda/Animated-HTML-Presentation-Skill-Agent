@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "title": "Health awareness",
+  "lang": "en",
+  "theme": "scientific",
+  "transition": "fade"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[The action that protects you]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Community \u00b7 Date]"
+  },
+  {
+   "type": "flip",
+   "title": "[Myth or fact?]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "cards": [
+    {
+     "front": "[Claim 1]",
+     "back": "[Verified answer]"
+    },
+    {
+     "front": "[Claim 2]",
+     "back": "[Verified answer]"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "[What to do, in order]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Notice",
+     "text": "[..]"
+    },
+    {
+     "title": "Act",
+     "text": "[..]"
+    },
+    {
+     "title": "Get help",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "[When to see a health professional]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    "[Sign]",
+    "[Sign]"
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Share this with one person]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "This is general information, not medical advice."
+  }
+ ]
+}

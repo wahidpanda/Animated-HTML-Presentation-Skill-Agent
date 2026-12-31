@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "title": "Marketing campaign",
+  "lang": "en",
+  "theme": "sunrise",
+  "transition": "slide"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[Campaign idea in one line]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Brand \u00b7 Period]"
+  },
+  {
+   "type": "quote",
+   "title": "[What the customer told us]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "quote": "[Real customer words]",
+   "by": "[Source]"
+  },
+  {
+   "type": "cards",
+   "title": "[Three channels carry the idea]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "items": [
+    {
+     "title": "Channel",
+     "text": "[Role]"
+    },
+    {
+     "title": "Channel",
+     "text": "[Role]"
+    },
+    {
+     "title": "Channel",
+     "text": "[Role]"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "[Planned budget split]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "kind": "donut",
+   "labels": [
+    "Social",
+    "Events",
+    "Search"
+   ],
+   "values": [
+    20,
+    35,
+    50
+   ],
+   "unit": "",
+   "summary": "[What the chart shows]",
+   "illustrative": true
+  },
+  {
+   "type": "timeline",
+   "title": "[Launch calendar]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "events": [
+    {
+     "when": "W1",
+     "title": "Tease",
+     "text": "[..]"
+    },
+    {
+     "when": "W2",
+     "title": "Launch",
+     "text": "[..]"
+    },
+    {
+     "when": "W4",
+     "title": "Review",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[How we will know it worked]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[KPI and target]"
+  }
+ ]
+}

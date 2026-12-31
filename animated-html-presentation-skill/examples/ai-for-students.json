@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "title": "Artificial Intelligence for University Students",
+  "lang": "en",
+  "theme": "signal",
+  "transition": "slide",
+  "research": {
+   "date": "2026-12-30",
+   "queries": [
+    "arXiv 1706.03762 Attention Is All You Need"
+   ],
+   "limits": "Claims were checked against search-result excerpts, not by reading each source in full. Verify before real use."
+  }
+ },
+ "sources": [
+  {
+   "id": "att",
+   "title": "Attention Is All You Need",
+   "publisher": "Vaswani et al., arXiv",
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1706.03762",
+   "accessed": "2026-12-30",
+   "type": "primary"
+  }
+ ],
+ "slides": [
+  {
+   "type": "title",
+   "title": "AI is a tool you can learn to question",
+   "notes": "Ask: who used an AI tool this week?",
+   "kicker": "Introduction to AI",
+   "subtitle": "What it is, how it learns, and how to use it well"
+  },
+  {
+   "type": "poll",
+   "title": "How often do you use AI for study?",
+   "options": [
+    "Daily",
+    "Sometimes",
+    "Never"
+   ],
+   "notes": "Count hands and tap."
+  },
+  {
+   "type": "cards",
+   "title": "Three nested ideas",
+   "notes": "Each is a subset of the one before.",
+   "build": true,
+   "items": [
+    {
+     "title": "Artificial intelligence",
+     "text": "Systems doing tasks we associate with human intelligence."
+    },
+    {
+     "title": "Machine learning",
+     "text": "Systems that learn patterns from data instead of fixed rules."
+    },
+    {
+     "title": "Deep learning",
+     "text": "Machine learning with many-layered neural networks."
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "A model learns by correcting errors",
+   "notes": "Click each step.",
+   "steps": [
+    {
+     "title": "Data",
+     "text": "Examples are collected and cleaned."
+    },
+    {
+     "title": "Predict",
+     "text": "The model makes a guess."
+    },
+    {
+     "title": "Measure",
+     "text": "The guess is compared with the right answer."
+    },
+    {
+     "title": "Update",
+     "text": "Parameters are nudged to reduce the error, then repeat."
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Modern language models build on the Transformer",
+   "notes": "The 2017 paper replaced recurrence with attention.",
+   "build": true,
+   "cite": [
+    "att"
+   ],
+   "items": [
+    "Proposed in 2017 for machine translation",
+    "Relies on attention instead of recurrence",
+    "Lets each token weigh other tokens"
+   ],
+   "evidence": [
+    {
+     "claim": "The Transformer relies on attention and drops recurrence.",
+     "source": "att",
+     "locator": "Abstract",
+     "checked": "excerpt",
+     "quote": "based solely on attention mechanisms, dispensing with recurrence"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Strong at some things, weak at others",
+   "notes": "Invite examples from students.",
+   "columns": [
+    {
+     "title": "Often helpful",
+     "items": [
+      "Drafting and summarising",
+      "Explaining in new ways",
+      "Finding code errors"
+     ]
+    },
+    {
+     "title": "Check carefully",
+     "items": [
+      "Facts and citations",
+      "Calculations",
+      "Sensitive decisions"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Use AI without giving away your learning",
+   "notes": "Refer to your university's policy.",
+   "items": [
+    "Follow your course's AI rules",
+    "Verify claims at the original source",
+    "Never paste private data",
+    "Be able to explain what you submit"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Which should you trust least without checking?",
+   "notes": "Discuss why.",
+   "question": "Which should you trust least without checking?",
+   "options": [
+    "A citation produced by a chatbot",
+    "A page you opened yourself",
+    "A library catalogue entry",
+    "Your own lab notes"
+   ],
+   "answer": 0,
+   "explain": "Generative models can produce references that do not exist."
+  },
+  {
+   "type": "closing",
+   "title": "Ask. Check. Understand.",
+   "notes": "Homework: verify one AI answer.",
+   "subtitle": "Try one AI answer this week and trace it to a source."
+  },
+  {
+   "type": "references",
+   "title": "References",
+   "notes": "Point students to the original paper."
+  }
+ ]
+}

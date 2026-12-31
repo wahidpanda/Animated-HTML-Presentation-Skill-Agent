@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "Developer tech talk",
+  "lang": "en",
+  "theme": "aurora",
+  "transition": "zoom"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "title": "[What we learned building it]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Speaker]"
+  },
+  {
+   "type": "flow",
+   "title": "[The request path]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "steps": [
+    {
+     "title": "Client",
+     "text": "[..]"
+    },
+    {
+     "title": "API",
+     "text": "[..]"
+    },
+    {
+     "title": "Queue",
+     "text": "[..]"
+    },
+    {
+     "title": "Store",
+     "text": "[..]"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "title": "[The key idea in code]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "code": "// keep under 12 lines\nconst answer = await service.run(input);"
+  },
+  {
+   "type": "compare",
+   "title": "[What we traded away]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "columns": [
+    {
+     "title": "Gained",
+     "items": [
+      "[..]"
+     ]
+    },
+    {
+     "title": "Lost",
+     "items": [
+      "[..]"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "poll",
+   "title": "[Which would you choose?]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "options": [
+    "Option A",
+    "Option B"
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "[Try it]",
+   "notes": "Replace bracketed text. Keep one message on this slide.",
+   "subtitle": "[Repository]"
+  }
+ ]
+}
